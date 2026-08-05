@@ -1,0 +1,35 @@
+Sales Analysis Report
+========================================
+
+Generated On        : 05-08-2026 12:21:00
+
+Total Revenue       : ₹150,100.00
+Total Orders        : 10
+Average Order Value : ₹15,010.00
+
+Top Selling Products
+----------------------------------------
+Mouse           : 7
+Headphones      : 4
+Keyboard        : 3
+Monitor         : 3
+Laptop          : 2
+
+Highest Revenue Product
+----------------------------------------
+Laptop          : ₹110,000.00
+
+Sales by City
+----------------------------------------
+Chennai         : ₹120,500.00
+Madurai         : ₹19,200.00
+Bangalore       : ₹6,900.00
+Coimbatore      : ₹3,500.00
+
+Monthly Sales
+----------------------------------------
+March           : ₹59,900.00
+January         : ₹57,200.00
+April           : ₹19,500.00
+February        : ₹13,500.00
+
